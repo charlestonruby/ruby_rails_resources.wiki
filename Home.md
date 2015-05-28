@@ -64,3 +64,4 @@
 - [Shoulda](https://github.com/thoughtbot/shoulda) - shoulda - Makes tests easy on the fingers and the eyes
 - [Grape](https://github.com/intridea/grape) - Rails API 
 - [Angular Rails CSRF](https://github.com/jsanders/angular_rails_csrf) - Fixes the CSRF in Rails + Angular.
+- [CarrierWave - File Uploading Gem](https://github.com/carrierwaveuploader/carrierwave) - Classier solution for file uploads for Rails, Sinatra and other Ruby web frameworks
