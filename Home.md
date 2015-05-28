@@ -14,6 +14,7 @@
 - [Rubular](http://rubular.com/) - Experiment with Regular Expressions
 - [Strftime Presets](http://www.foragoodstrftime.com/) - Strftime presets
 - [Open Source Projects](https://github.com/golive/dev-wiki/wiki/Big-open-source-Rails-Apps) - Open Source Rails Apps
+- [Ruby Blogs](http://rubycorner.com/) - Ruby blog directory
 
 # Command line, Git
 
