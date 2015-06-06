@@ -29,6 +29,7 @@
 - [Mozilla Developer Network - JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) - documentation for JavaScript
 - [Code Combat](http://codecombat.com/) - Learn JavaScript by playing a game
 - [Pictaculous](http://www.pictaculous.com/) - Generate a palette based on a passed in image.
+- [Planet CSS/JS Organization] (http://planet.io/blog/how-to-do-structure-javascript-and-css-in-ruby-on-rails/) - How we structure JavaScript and CSS in Ruby on Rails
 
 # Rails
 
