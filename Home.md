@@ -23,6 +23,7 @@
 - [Pro Git](http://git-scm.com/book) - free book on using Git
 - [GitHub Bootcamp](https://help.github.com/categories/54/articles) - series of articles on basic GitHub use
 - [GitHub Guides](https://guides.github.com/) - series of guides on further GitHub use
+- [How to undo (almost) anything with Git](https://github.com/blog/2019-how-to-undo-almost-anything-with-git) - How to undo (almost) anything with Git
 
 # HTML, CSS, JavaScript
 
